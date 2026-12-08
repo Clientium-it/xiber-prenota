@@ -106,7 +106,7 @@ function clearCal(){show(assign,false);show(frameBox,false);show(reset,false);ca
 function route(key){
   const s=SALES[key];
   assign.innerHTML=`Referente: <b>${s.nome}</b>`;
-  cal.src=BASE+s.cal;
+  cal.src=BASE+s.cal+(location.search||"");
   show(assign,true);show(frameBox,true);show(reset,true);
 }
 
